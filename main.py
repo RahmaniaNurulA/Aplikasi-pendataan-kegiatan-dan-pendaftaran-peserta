@@ -1,5 +1,11 @@
+from manajemen_data import ManajemenKegiatan
+from menu import Menu
+ 
+ 
 def main():
-    print("=== APLIKASI PENDATAAN KEGIATAN DAN PENDAFTARAN PESERTA ===")
+    manajemen = ManajemenKegiatan()
+    menu = Menu(manajemen)
+    menu.jalankan()
  
  
 if __name__ == "__main__":

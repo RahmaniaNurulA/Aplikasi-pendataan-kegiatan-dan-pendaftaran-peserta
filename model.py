@@ -1,20 +1,22 @@
-
 class Kegiatan:
-    def __init__(self, kode_kegiatan, nama_kegiatan, tanggal, lokasi, kuota):
-        self.kode_kegiatan = kode_kegiatan
-        self.nama_kegiatan = nama_kegiatan
+    def __init__(self, kode, nama, tanggal, lokasi, kuota):
+        self.kode = kode
+        self.nama = nama
         self.tanggal = tanggal
         self.lokasi = lokasi
         self.kuota = kuota
 
-    def __str__(self):
+    def tampilkan_info(self):
         return (
-            f"Kode Kegiatan: {self.kode_kegiatan}\n"
-            f"Nama Kegiatan: {self.nama_kegiatan}\n"
+            f"Kode Kegiatan: {self.kode}\n"
+            f"Nama Kegiatan: {self.nama}\n"
             f"Tanggal: {self.tanggal}\n"
             f"Lokasi: {self.lokasi}\n"
-            f"Kuota: {self.kuota}"
+            f"Kuota: {self.kuota}\n"
         )
+
+    def __str__(self):
+        return self.tampilkan_info()
 
 
 class Peserta:
@@ -23,9 +25,12 @@ class Peserta:
         self.nama = nama
         self.kode_kegiatan = kode_kegiatan
 
-    def __str__(self):
+    def tampilkan_info(self):
         return (
             f"ID Peserta: {self.id_peserta}\n"
             f"Nama: {self.nama}\n"
-            f"Kode Kegiatan: {self.kode_kegiatan}"
+            f"Kode Kegiatan: {self.kode_kegiatan}\n"
         )
+
+    def __str__(self):
+        return self.tampilkan_info()
