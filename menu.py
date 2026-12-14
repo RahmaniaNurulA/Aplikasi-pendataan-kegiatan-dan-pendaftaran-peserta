@@ -98,7 +98,7 @@ class Menu:
  
     def jalankan(self):
         while True:
-            print("=== MENU UTAMA ===")
+            print("=== APLIKASI SEMINAR DAN WORKSHOP ===")
             print("1. Kelola Kegiatan")
             print("2. Daftar Peserta")
             print("3. Cari Kegiatan")
