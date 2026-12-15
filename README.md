@@ -22,7 +22,9 @@ Aplikasi console berbasis Python (OOP) untuk mencatat kegiatan program studi, se
 Data disimpan di dictionary Python selama program berjalan. Seluruh data yang dipakai hanya data contoh (dummy).
 
 **Struktur File**
+
 Aplikasi-pendataan-kegiatan/
+
 ├── README.md
 
 ├── main.py
