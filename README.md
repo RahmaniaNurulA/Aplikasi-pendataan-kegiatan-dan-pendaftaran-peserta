@@ -1,4 +1,5 @@
 **Aplikasi Pendataan Kegiatan dan Pendaftaran Peserta**
+
 Program Aplikasi berbasis terminal dari Kelompok 5 Kelas B PTIK
 
 Aplikasi console berbasis Python (OOP) untuk mencatat kegiatan program studi, seperti seminar, workshop, dan pelatihan, serta mendaftarkan pesertanya. Project ini dibuat oleh Kelompok 5 sebagai UAS Project Kelompok: Pengembangan Aplikasi Python Berbasis OOP secara Kolaboratif Menggunakan Git & GitHub.
@@ -23,9 +24,13 @@ Data disimpan di dictionary Python selama program berjalan. Seluruh data yang di
 **Struktur File**
 Aplikasi-pendataan-kegiatan/
 ├── README.md
+
 ├── main.py
+
 ├── model.py
+
 ├── manajemen_data.py
+
 └── menu.py
 
 1. main.py: Membuat objek dan menjalankan menu utama
@@ -36,8 +41,7 @@ Aplikasi-pendataan-kegiatan/
 
 **Cara Menjalankan**
 1. Pastikan Python sudah terpasang.
-2. Clone repository: git clone (https://github.com/RahmaniaNurulA/Aplikasi-pendataan-kegiatan-dan-pendaftaran-peserta) 
-cd Aplikasi-pendataan-kegiatan
+2. Clone repository: git clone (https://github.com/RahmaniaNurulA/Aplikasi-pendataan-kegiatan-dan-pendaftaran-peserta) -> cd Aplikasi-pendataan-kegiatan-dan-pendaftaran-peserta
 3. Jalankan aplikasi:
 python main.py
 4. Pilih menu sesuai angka yang tampil: Kelola Kegiatan, Daftar Peserta, Cari Kegiatan, Lihat Peserta, atau Keluar.
